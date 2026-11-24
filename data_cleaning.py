@@ -47,6 +47,7 @@ df = df[[
     'horsepower', 'weight', 'acceleration', 'model_year',
     'model_year_full', 'origin'
 ]]
+
 # SAVE DATA
 df.to_csv("Automobile_clean.csv", index=False)
 print("تم الحفظ: Automobile_clean.csv")

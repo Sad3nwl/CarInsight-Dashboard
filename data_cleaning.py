@@ -24,6 +24,7 @@ fix_manufactor={
     'capri': 'ford',
     'hi': 'plymouth',
 }
+
 df['manufacturer']=df['manufacturer'].replace(fix_manufactor)
 # model_year: Add a column for the full, readable model year.
 df['model_year_full'] = 1900 + df['model_year']

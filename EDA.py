@@ -1,4 +1,6 @@
 # made by sad3nwl >>
+# follow me on kaggle 
+
 import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
